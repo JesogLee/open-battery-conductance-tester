@@ -1,0 +1,18 @@
+# Altium local history, previews, logs
+History/
+__Previews/
+Project Logs for*/
+Project Outputs for*/
+*.PrjPcbStructure
+*.~*
+
+# Firmware build output
+firmware/build/
+*.o
+*.d
+*.elf
+*.map
+
+# Python
+__pycache__/
+.venv/
