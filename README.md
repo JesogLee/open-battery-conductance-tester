@@ -15,7 +15,7 @@ conditions that measurement breaks down.
 Commercial testers use opaque proprietary calculations and do not report
 uncertainty to the user. This project is an open design that does.
 
-Results
+## Results
 Measure	Result	Evidence
 Shunt accuracy	not yet measured	docs/test-reports/
 CCA model error (leave-one-out)	not yet measured	analysis/
