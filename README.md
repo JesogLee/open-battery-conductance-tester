@@ -12,7 +12,7 @@ conditions that measurement breaks down.
 **Status:** In Progress
 
 ## Block Diagram
-![Block diagram: STM32 dev board, MOSFET current sink, Kelvin sensing, lock-in](media/block-diagram.drawio.png)
+![Block diagram: STM32 dev board, MOSFET current sink, Kelvin sensing, lock-in](media/block-diagram-screenshot.png)
 
 ## Problem
 Commercial testers use opaque proprietary calculations and do not report
