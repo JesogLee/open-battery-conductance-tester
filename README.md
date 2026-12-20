@@ -9,7 +9,10 @@ This project explores how well a ~1 kHz conductance reading can actually
 predict cold cranking amps in 12 V lead-acid batteries, and under what
 conditions that measurement breaks down.
 
-**Status:** Design (Rev A not yet ordered)
+**Status:** In Progress
+
+## Block Diagram
+![Block diagram: STM32 dev board, MOSFET current sink, Kelvin sensing, lock-in](media/block-diagram.drawio.png)
 
 ## Problem
 Commercial testers use opaque proprietary calculations and do not report
