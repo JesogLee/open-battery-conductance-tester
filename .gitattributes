@@ -4,3 +4,12 @@
 *.PcbLib binary
 *.pdf    binary
 data/raw/** -text
+
+# LTspice: store exactly as saved (some versions write UTF-16)
+*.asc -text
+*.asy -text
+*.plt -text
+
+# LTspice simulation output (regenerated on every run)
+*.raw
+*.log
